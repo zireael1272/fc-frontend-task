@@ -8,6 +8,7 @@ import Footer from '../../components/Footer/Footer';
 import styles from './Home.module.sass';
 import carouselConstants from '../../carouselConstants';
 import Spinner from '../../components/Spinner/Spinner';
+import BrandableCollections from '../../components/component';
 
 const Home = props => {
   const [index, setIndex] = useState(0);
@@ -55,6 +56,7 @@ const Home = props => {
                 </Link>
               </div>
             </div>
+            <BrandableCollections />
             <div className={styles.greyContainer}>
               <SlideBar
                 images={carouselConstants.mainSliderImages}
